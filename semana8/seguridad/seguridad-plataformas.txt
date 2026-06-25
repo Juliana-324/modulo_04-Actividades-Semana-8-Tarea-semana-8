@@ -1,0 +1,5 @@
+No exponer datos personales (Privacidad por defecto)
+Proteger credenciales (Autenticación robusta)
+Usar conexiones seguras (Cifrado de datos)
+Registrar accesos (Auditoría de actividad)
+Limitar acceso a información sensible (Principio de menor privilegio)
